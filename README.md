@@ -30,7 +30,7 @@
 - SAP Core Modules  
 - Cybersecurity & Threat Modeling  
 - Python Django Full Stack  
-- Cloud & DevOps Basics
+- Cloud & DevOps 
 
 ---
 
